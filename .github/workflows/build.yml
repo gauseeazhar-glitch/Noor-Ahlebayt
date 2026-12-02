@@ -10,6 +10,7 @@ jobs:
           mkdir -p app/src/main/java/app/noor/ahlulbayt app/src/main/assets
           [ -f MainActivity.java ] && mv MainActivity.java app/src/main/java/app/noor/ahlulbayt/
           [ -f AndroidManifest.xml ] && mv AndroidManifest.xml app/src/main/
+          [ -d res ] && cp -r res app/src/main/
           for f in index.html noor-core.bin noor-hadith.bin; do
             [ -f "$f" ] && mv "$f" app/src/main/assets/
           done
