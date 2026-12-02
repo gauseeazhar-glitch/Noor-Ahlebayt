@@ -11,6 +11,9 @@ jobs:
           [ -f MainActivity.java ] && mv MainActivity.java app/src/main/java/app/noor/ahlulbayt/
           [ -f AndroidManifest.xml ] && mv AndroidManifest.xml app/src/main/
           [ -d res ] && cp -r res app/src/main/
+          mkdir -p app/src/main/res/mipmap-xxxhdpi
+          cp noor_icon.png app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+          cp noor_icon_round.png app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png
           for f in index.html noor-core.bin noor-hadith.bin; do
             [ -f "$f" ] && mv "$f" app/src/main/assets/
           done
